@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+Machine+Learning;Learning+Data+Science+and+AI;Building+Projects+with+Python;Turning+Data+into+Insights" />
 </p><p align="center">
   <img src="https://komarev.com/ghpvc/?username=awesome70&label=Profile%20Views&color=00F7FF&style=flat" />
-  <img src="https://img.shields.io/github/followers/awesome70?label=Followers&style=flat&color=blue" />
+  <img src="https://img.shields.io/github/followers/Awesome70?label=Followers&style=social" />
 </p>---
 
 🧑‍💻 About Me
