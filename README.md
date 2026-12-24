@@ -52,6 +52,35 @@ I enjoy understanding how things work behind the scenes — from mathematical al
   <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,django,figma" />
 </p>---
 
+
+
+Professional & Soft Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Leadership-4A90E2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Communication-00A6A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Teamwork-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Problem_Solving-E67E22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Critical_Thinking-34495E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Adaptability-27AE60?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Time_Management-16A085?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Decision_Making-9B59B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Creative_Thinking-E84393?style=for-the-badge" />
+</p>My Core Strengths
+
+- 👨‍💼 Leadership: Organizing tasks, taking responsibility, and guiding a team.
+- 🗣️ Communication: Expressing ideas clearly and listening effectively.
+- 🤝 Teamwork: Collaborating and contributing towards shared goals.
+- 🧩 Problem Solving: Breaking complex problems into smaller, manageable parts.
+- 🧠 Critical Thinking: Analyzing information and making logical decisions.
+- 🔄 Adaptability: Learning new technologies and adapting to challenges.
+- ⏳ Time Management: Prioritizing tasks and managing deadlines.
+
+
+
+
+
+
 📊 My Skill Levels
 
 <p align="center">
@@ -61,10 +90,10 @@ I enjoy understanding how things work behind the scenes — from mathematical al
 «These are self-assessed learning levels, not automatically measured proficiency scores.»
 
 Skill| Progress
-Python| https://geps.dev/progress/75
-NumPy & Pandas| https://geps.dev/progress/70
-Machine Learning| https://geps.dev/progress/55
-Matplotlib & Seaborn| https://geps.dev/progress/65
+Python ![](https://geps.dev/progress/75)
+NumPy & Pandas ![](https://geps.dev/progress/70)
+Machine Learning ![](https://geps.dev/progress/55)
+Matplotlib & Seaborn ![](https://geps.dev/progress/65)
 SQL & MySQL| https://geps.dev/progress/50
 Microsoft Excel| https://geps.dev/progress/50
 Power BI| https://geps.dev/progress/35
